@@ -1,10 +1,5 @@
 
-// =====================================
-// PRIYANKA KURLIYE - PORTFOLIO JAVASCRIPT
-// =====================================
-
-
-// 1. MOBILE NAVIGATION
+// MOBILE NAVIGATION
 
 const menuBtn = document.getElementById("menuBtn");
 const navLinks = document.getElementById("navLinks");
@@ -65,7 +60,7 @@ document.querySelectorAll('.nav-links a[href^="#"]').forEach(link => {
 });
 
 
-// 2. DARK / LIGHT THEME
+// DARK / LIGHT THEME
 
 const themeToggle = document.getElementById("themeToggle");
 
@@ -109,7 +104,7 @@ if (themeToggle) {
 }
 
 
-// 3. AUTOMATIC FOOTER YEAR
+// AUTOMATIC FOOTER YEAR
 
 const yearElement = document.getElementById("year");
 
@@ -118,7 +113,7 @@ if (yearElement) {
 }
 
 
-// 4. SCROLL REVEAL ANIMATIONS
+// SCROLL REVEAL ANIMATIONS
 
 if ("IntersectionObserver" in window) {
 
@@ -142,7 +137,7 @@ if ("IntersectionObserver" in window) {
     );
 
     document.querySelectorAll(
-        ".about-content, .skill-card, .project-card, .education-card, .contact-content"
+        ".about-content, .skill-card, .project-card, .education-card"
     ).forEach(element => {
 
         element.classList.add("reveal");
@@ -153,7 +148,7 @@ if ("IntersectionObserver" in window) {
 }
 
 
-// 5. PROFILE PHOTO UPLOAD
+// PROFILE PHOTO UPLOAD
 
 const photoUpload = document.getElementById("photoUpload");
 
@@ -300,7 +295,7 @@ if (photoUpload && profileImage) {
 }
 
 
-// 6. ACTIVE NAVIGATION LINK
+// ACTIVE NAVIGATION LINK
 
 const pageSections = document.querySelectorAll("main section[id]");
 
@@ -334,30 +329,6 @@ window.addEventListener("scroll", () => {
 }, { passive: true });
 
 
-// 7. CONTACT FORM
-
-// FormSubmit handles the actual email submission.
-// Do not prevent the default submission for a valid form.
-
-const contactForm = document.getElementById("contactForm");
-
-if (contactForm) {
-
-    contactForm.addEventListener("submit", event => {
-
-        if (!contactForm.checkValidity()) {
-
-            event.preventDefault();
-
-            contactForm.reportValidity();
-
-        }
-
-    });
-
-}
-
-
-// 8. CONSOLE MESSAGE
+// CONSOLE MESSAGE
 
 console.log("Priyanka's Portfolio Loaded Successfully!");

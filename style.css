@@ -241,7 +241,7 @@ button, input, textarea {
 
 .social-links a {
     color: var(--muted);
-    font-size: 21px;
+    font-size: 15px;
     transition: 0.3s;
 }
 
@@ -620,60 +620,42 @@ button, input, textarea {
     margin-bottom: 25px;
 }
 
+
 .contact-detail {
     display: flex;
     align-items: center;
-    gap: 15px;
+    gap: 12px;
     color: var(--muted);
-    font-size: 13px;
+    font-size: 11px;
     margin: 20px 0;
+    text-decoration: none;
+    width: fit-content;
+    cursor: pointer;
+    transition: 0.3s ease;
 }
 
 .contact-detail i {
     width: 40px;
     height: 40px;
+    flex-shrink: 0;
     display: grid;
     place-items: center;
     background: var(--card);
     color: var(--primary);
     border-radius: 10px;
+    transition: 0.3s ease;
 }
 
-.contact-form {
-    display: flex;
-    flex-direction: column;
-    gap: 15px;
-    padding: 30px;
-    background: var(--card);
-    border: 1px solid var(--border);
-    border-radius: 15px;
-    box-shadow: var(--shadow);
+.contact-detail:hover {
+    color: var(--primary);
+    transform: translateX(5px);
 }
 
-.contact-form input,
-.contact-form textarea {
-    width: 100%;
-    padding: 14px;
-    background: var(--card);
-    border: 1px solid var(--border);
-    color: var(--text);
-    border-radius: 8px;
-    outline: none;
-    resize: vertical;
+.contact-detail:hover i {
+    background: var(--primary);
+    color: white;
 }
 
-.contact-form input:focus,
-.contact-form textarea:focus {
-    border-color: var(--primary);
-}
-
-.contact-form .btn {
-    width: fit-content;
-}
-
-.form-note {
-    line-height: 1.5;
-}
 
 /* FOOTER */
 
